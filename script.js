@@ -1,0 +1,1 @@
+console.log("FRAIS STORE LOADED SUCCESSFULLY");
